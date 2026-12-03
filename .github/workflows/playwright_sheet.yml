@@ -2,10 +2,9 @@ name: Run Selenium & Send to Apps Script
 
 on:
   schedule:
-    - cron: '11 14 * * 1-5' # จันทร์-ศุกร์ เวลา 18:00 น.
-    - cron: '50 13 * * 1-5' # จันทร์-ศุกร์ เวลา 18:00 น.
+    - cron: '*/30 * * * 1-5' # รันทุก 30 นาที (นาทีที่ 0 และ 30 ของทุกชั่วโมง UTC) จันทร์-ศุกร์
   workflow_dispatch:
-
+  
 jobs:
   run-bot:
     runs-on: ubuntu-latest
